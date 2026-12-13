@@ -280,7 +280,7 @@ export const Skills: Skill[] = [
   {
     name: 'LM Studio',
     alias: 'lm',
-    icon: 'simple-icons:lmstudio',
+    icon: 'thesvg-color:lm-studio',
     visible: true,
     isFeatured: true,
     category: SkillCategories.LMStudio,
@@ -351,5 +351,13 @@ export const Skills: Skill[] = [
     visible: true,
     isFeatured: false,
     category: SkillCategories.PromptEngineering,
+  },
+  {
+    name: 'Transformers.js',
+    alias: 'transformers_js',
+    icon: 'devicon:huggingface',
+    visible: true,
+    isFeatured: true,
+    category: SkillCategories.TransformersJS,
   },
 ];

@@ -6,7 +6,9 @@ export type PortfolioState = {
   openFiles: FakeFile[];
   currentFile: FakeFile | null;
   showLeftSidebar: boolean;
+  showChatbot: boolean;
   jsonFileLineCounts: number | null;
+  loadingModel: boolean;
 };
 
 export type PortfolioActions = {
@@ -16,8 +18,9 @@ export type PortfolioActions = {
     fileToRemoveBelongsTo: FakeFileBelongsTo,
   ) => void;
   toggleLeftSidebar: () => void;
+  toggleChatbot: () => void;
   setJsonFileLineCounts: (count: number | null) => void;
-
+  setLoadingModel: (loading: boolean) => void;
   resetState: () => void;
 };
 
@@ -27,7 +30,9 @@ const initialState: PortfolioState = {
   openFiles: [],
   currentFile: null,
   showLeftSidebar: true,
+  showChatbot: false,
   jsonFileLineCounts: null,
+  loadingModel: true,
 };
 
 export const usePortfolioStore = create<PortfolioStore>()(
@@ -119,8 +124,12 @@ export const usePortfolioStore = create<PortfolioStore>()(
         }),
       toggleLeftSidebar: () =>
         set((state) => ({ showLeftSidebar: !state.showLeftSidebar })),
+      toggleChatbot: () =>
+        set((state) => ({ showChatbot: !state.showChatbot })),
       setJsonFileLineCounts: (count: number | null) =>
         set({ jsonFileLineCounts: count }),
+      setLoadingModel: (loading: boolean) =>
+        set({ loadingModel: loading }),
       // eslint-disable-next-line @typescript-eslint/no-unused-vars
       resetState: () => set((_state) => initialState),
     }),

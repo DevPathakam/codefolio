@@ -4,6 +4,7 @@ import { DownloadResumeButton } from '../client/portfolio/DownloadResumeButton';
 import { FooterFileType } from '../client/portfolio/FooterFileType';
 import { FooterLineCounts } from '../client/portfolio/FooterLineCounts';
 import { getEmail } from '@/utils/commonHelper';
+import ModelStatusIndicator from '../client/ModelStatusIndicator';
 
 export const AppFooter = () => {
   return (
@@ -22,6 +23,8 @@ export const AppFooter = () => {
         </Link>
 
         <DownloadResumeButton />
+
+        <ModelStatusIndicator />
       </div>
 
       {/* Right side */}

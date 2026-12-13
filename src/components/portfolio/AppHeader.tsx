@@ -1,6 +1,7 @@
 import { ToggleSidebar } from '@/components/client/portfolio/ToggleSidebar';
 import { Icon } from '@iconify/react';
 import Link from 'next/link';
+import { ToggleChat } from '../client/portfolio/ToggleChat';
 
 export const AppHeader = () => {
   return (
@@ -23,6 +24,7 @@ export const AppHeader = () => {
 
       <div className="px-4 my-1 flex items-center gap-2">
         <ToggleSidebar />
+        <ToggleChat />
       </div>
     </header>
   );

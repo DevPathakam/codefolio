@@ -8,6 +8,7 @@ import { Tabbar } from '@/components/portfolio/Tabbar';
 import { AppFooter } from '@/components/portfolio/AppFooter';
 import { Skills } from '@/data/skills/skills';
 import { SkillTooltip } from '@/components/client/SkillTooltip';
+import { ChatWrapper } from '@/components/client/ChatWrapper';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -68,6 +69,8 @@ export default function RootLayout({
                 <div className={`flex-1 overflow-y-auto ${ScrollbarClasses}`}>
                   {children}
                 </div>
+
+                <ChatWrapper />
               </main>
             </div>
           </div>

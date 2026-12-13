@@ -13,6 +13,8 @@ export const CategoryValues = [
   'others',
   'stylesheets',
   'animation',
+  'ai',
+  //'machine-learning',
 ] as const;
 
 export const SkillCategories: { [key: string]: SkillCategory[] } = {
@@ -48,7 +50,7 @@ export const SkillCategories: { [key: string]: SkillCategory[] } = {
   Git: ['tools'],
   Github: ['tools'],
   JIRA: ['tools'],
-  LMStudio: ['tools', 'backend'],
+  LMStudio: ['tools', 'backend', 'ai'],
   Ollama: ['tools'],
   Cursor: ['tools'],
   ESLint: ['tools'],
@@ -58,4 +60,5 @@ export const SkillCategories: { [key: string]: SkillCategory[] } = {
   ResponsiveWebDesign: ['others'],
   RESTAPI: ['others'],
   PromptEngineering: ['others'],
+  TransformersJS: ['libraries', 'frontend', 'ai'],
 };
