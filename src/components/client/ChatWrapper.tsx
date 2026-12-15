@@ -27,10 +27,8 @@ export const ChatWrapper = () => {
     if (!worker.current) {
       // Create the worker if it does not yet exist.
       worker.current = new Worker(
-        new URL('../../../workers/chat.worker.ts', import.meta.url),
-        {
-          type: 'module',
-        },
+        new URL('../../workers/chat.worker.ts', import.meta.url),
+        { type: 'module' },
       );
     }
 
